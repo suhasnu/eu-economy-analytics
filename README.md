@@ -67,6 +67,10 @@ cd dbt && dbt build --profiles-dir .
 Needs `BQ_PROJECT`, `BQ_RAW_DATASET`, `BQ_DBT_DATASET`, `BQ_LOCATION` and Google
 application default credentials.
 
+A `.pbix` with the data already loaded is attached to the
+[latest release](../../releases/latest), for anyone who wants to open the report
+without a BigQuery connection.
+
 ## Notes
 
 - Unemployment is the Eurostat harmonised rate, lower than the Bundesagentur figure.
